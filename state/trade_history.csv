@@ -1,1 +1,2 @@
 entry_time,exit_time,entry_price,exit_price,quantity,net_return_pct,net_pnl,exit_reason
+2026-12-30T23:00:00+00:00,2026-12-31T16:00:00+00:00,49596.16,49100.1984,0.005035672116550959,-1.1979010000000012,-2.994752500000004,STOP
